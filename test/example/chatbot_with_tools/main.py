@@ -35,7 +35,7 @@ class ToolCallNode(Node):
         for tc, result in zip(tool_calls, results):
             print(f"[Tool]执行: {tc.name}({tc.arguments})")
             print(f"[Tool]结果: {result.content[:100]}...")
-        messages.append(result.to_message())
+            messages.append(result.to_message())
 
         return "chat", None
 

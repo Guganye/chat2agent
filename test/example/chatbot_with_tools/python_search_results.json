@@ -1,0 +1,32 @@
+{
+  "query": "python",
+  "max_results": 5,
+  "returned_count": 5,
+  "results": [
+    {
+      "title": "Welcome to Python.org",
+      "href": "https://www.python.org/",
+      "body": "The Python Software Foundation (PSF) is the charity (run by humans!) supporting the Python community and protecting the Python programming language. Help the PSF keep Python free, forever, for everyone."
+    },
+    {
+      "title": "Download Python | Python.org Online Python - IDE, Editor, Compiler, Interpreter Online Python Compiler (Editor) + Code Visualizer - Programiz Python Tutorial - W3Schools Python 基础教程 | 菜鸟教程 Python 3.15 documentation",
+      "href": "https://www.python.org/downloads/",
+      "body": "Source and binary executables are signed by the release manager or binary builder using their OpenPGP key. Release files for currently supported releases are signed by the following: 1. Thomas Wouters (3.12.x and 3.13.x source files and tags) (key id: A821E680E5FA6305) 2. Pablo Galindo Salgado (3.10.x and 3.11.x source files and tags) (key id: 64E62... See full list on python.org (Updated for Azure Trusted Signing, which applies for all releases chronologically from 3.14.0a1) The Windows installers and all binaries produced as part of each Python release are signed using an Authenticode signing certificate issued to the Python Software Foundation. This can be verified by viewing the properties of any executable file, lookin... See full list on python.org Installer packages for Python on macOS downloadable from python.org are signed with an Apple Developer ID Installer certificate. 1. As of Python 3.11.4 and 3.12.0b1 (2023-05-23), release installer packages are signed with certificates issued to the Python Software Foundation (Apple Developer ID BMM5U3QVKW)). 2. Installer packages for previous r... See full list on python.org See full list on python.org Build and Run your Python code instantly. Online-Python is a quick and easy tool that helps you to build, compile, test your python programs. Write and run Python code using our online Python compiler (editor) that's blazing fast and easy to use for beginners. Enjoy additional features like code sharing and code visualization. Python is a popular programming language. Python can be used on a server to create web applications. Python is easy to learn - You will enjoy it! Python 基础教程 Python 是一种解释型、面向对象、动态数据类型的高级程序设计语言。 Python 由 Guido van Rossum 于 1989 年底发明，第一个公开发行版发行于 1991 年。 像 Perl 语言一样, Python 源代码同样遵循 GPL (GNU General Public License) 协议。 1 day ago · What's new in Python 3.15? Or all \"What's new\" documents since Python 2.0 Tutorial Start here: a tour of Python's syntax and features Built-ins reference Built-in functions and classes Library reference Standard library modules Language reference Syntax and language elements Python setup and usage How to install, configure, and use Topic guides In-depth how-to and topic guides ..."
+    },
+    {
+      "title": "Online Python - IDE, Editor, Compiler, Interpreter",
+      "href": "https://www.online-python.com/",
+      "body": "Build and Run your Python code instantly. Online-Python is a quick and easy tool that helps you to build, compile, test your python programs."
+    },
+    {
+      "title": "Online Python Compiler (Editor) + Code Visualizer - Programiz",
+      "href": "https://www.programiz.com/python-programming/online-compiler/",
+      "body": "Write and run Python code using our online Python compiler (editor) that's blazing fast and easy to use for beginners. Enjoy additional features like code sharing and code visualization."
+    },
+    {
+      "title": "Python Tutorial - W3Schools",
+      "href": "https://www.w3schools.com/python/",
+      "body": "Python is a popular programming language. Python can be used on a server to create web applications. Python is easy to learn - You will enjoy it!"
+    }
+  ]
+}

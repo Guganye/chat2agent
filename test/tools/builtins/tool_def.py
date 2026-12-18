@@ -30,6 +30,7 @@ class Tool:
 def get_builtins_tools() -> List[Tool]:
     from .search import search
     from .write import write_file
+    from .read import read_file
 
     return [
         Tool(
@@ -56,5 +57,17 @@ def get_builtins_tools() -> List[Tool]:
                 "required": ["path", "content"],
             },
             fn=write_file,
+        ),
+        Tool(
+            name="read",
+            description="Read and return the full content of a file.",
+            parameters={
+                "type": "object",
+                "properties": {
+                    "path": {"type": "string", "description": "File path"},
+                },
+                "required": ["path"],
+            },
+            fn=read_file,
         ),
     ]
